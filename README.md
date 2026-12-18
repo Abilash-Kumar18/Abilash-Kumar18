@@ -81,7 +81,7 @@
 ![Express](https://img.shields.io/badge/Express-0B0F1A?style=for-the-badge&logo=express&logoColor=ffffff)
 ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-0B0F1A?style=for-the-badge&logo=cssmodules&logoColor=ffffff)
 
-### 🧠 AI / Automation / Tools
+### 🧠Automation / Tools
 ![n8n](https://img.shields.io/badge/n8n-0B0F1A?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Git](https://img.shields.io/badge/Git-0B0F1A?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-0B0F1A?style=for-the-badge&logo=github&logoColor=ffffff)
